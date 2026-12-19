@@ -1,7 +1,7 @@
 ---
 layout: archive
-title: "Working papers"
-permalink: /working-papers/
+title: "Working results"
+permalink: /working-results/
 author_profile: true
 ---
 
