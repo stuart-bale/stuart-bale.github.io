@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Stuart D. Bale"
   avatar           : "profile.jpg"
-  bio              : "Experimental Space Physicist at UC Berkeley"
+  bio              : "Experimental Space Astrophysicist at the University of California, Berkeley and Imperial College"
   location         : "Berkeley, CA"
   employer         :
   pubmed           : 
@@ -109,7 +109,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "sdbale"
+  twitter          :
   vine             :
   weibo            :
   xing             :

@@ -4,7 +4,7 @@ main:
     url: /projects/
 
   - title: "Publications"
-    url: /publications/
+    url: "https://ui.adsabs.harvard.edu/search/q=author%3A%22Bale%2C%20S.%20D.%22%20collection%3Aastronomy&sort=date%20desc%2C%20bibcode%20desc"
 
   - title: "Working papers"
     url: /working-papers/
