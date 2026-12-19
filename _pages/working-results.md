@@ -5,7 +5,5 @@ permalink: /working-results/
 author_profile: true
 ---
 
-<!-- Add entries like this:
-**[Title](https://arxiv.org/abs/XXXX.XXXXX)**  
-Bale et al., submitted to ApJL (2026)
--->
+**[PFSS viewer for Parker Solar Probe](https://stuart-bale.github.io/pfss-viewer/)**  
+Interactive potential field source surface (PFSS) mapping of Parker Solar Probe to its solar source regions.
