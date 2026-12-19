@@ -39,3 +39,8 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* Site tweak: smaller text in the main content pane (sidebar and menu unchanged) */
+.page__content,
+.archive {
+  font-size: 0.9em;
+}
