@@ -5,7 +5,7 @@ permalink: /publication/2007-05-01-measurement-of-large-parallel-and-perpendicul
 date: 2007-05-01
 venue: 'Physical Review Letters'
 link: 'https://doi.org/10.1103/PhysRevLett.98.205001'
-excerpt: 'Bale et al., Physical Review Letters 98, 205001 (2007)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Physical Review Letters 98, 205001 (2007)

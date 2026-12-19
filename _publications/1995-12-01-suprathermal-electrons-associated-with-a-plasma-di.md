@@ -5,7 +5,7 @@ permalink: /publication/1995-12-01-suprathermal-electrons-associated-with-a-plas
 date: 1995-12-01
 venue: 'Journal of Geophysical Research'
 link: 'https://doi.org/10.1029/95JA01630'
-excerpt: 'Bale et al., Journal of Geophysical Research 100, 23749 (1995)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Journal of Geophysical Research 100, 23749 (1995)

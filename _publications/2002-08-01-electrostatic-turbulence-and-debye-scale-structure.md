@@ -5,7 +5,7 @@ permalink: /publication/2002-08-01-electrostatic-turbulence-and-debye-scale-stru
 date: 2002-08-01
 venue: 'ApJ Letters'
 link: 'https://doi.org/10.1086/342609'
-excerpt: 'Bale et al., ApJ Letters 575, L25 (2002)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., ApJ Letters 575, L25 (2002)

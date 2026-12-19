@@ -5,7 +5,7 @@ permalink: /publication/2003-12-01-density-transition-scale-at-quasiperpendicula
 date: 2003-12-01
 venue: 'Physical Review Letters'
 link: 'https://doi.org/10.1103/PhysRevLett.91.265004'
-excerpt: 'Bale et al., Physical Review Letters 91, 265004 (2003)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Physical Review Letters 91, 265004 (2003)

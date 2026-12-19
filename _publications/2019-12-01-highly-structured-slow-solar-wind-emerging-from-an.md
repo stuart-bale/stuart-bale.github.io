@@ -5,7 +5,7 @@ permalink: /publication/2019-12-01-highly-structured-slow-solar-wind-emerging-fr
 date: 2019-12-01
 venue: 'Nature'
 link: 'https://doi.org/10.1038/s41586-019-1818-7'
-excerpt: 'Bale et al., Nature 576, 237 (2019)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Nature 576, 237 (2019)

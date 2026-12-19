@@ -5,7 +5,7 @@ permalink: /publication/1999-03-01-observation-of-topside-ionospheric-mf-hf-radi
 date: 1999-03-01
 venue: 'Geophysical Research Letters'
 link: 'https://doi.org/10.1029/1999GL900048'
-excerpt: 'Bale, Geophysical Research Letters 26, 667 (1999)'
+excerpt: 'Bale'
 ---
 
 Bale, Geophysical Research Letters 26, 667 (1999)

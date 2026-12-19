@@ -5,7 +5,7 @@ permalink: /publication/2005-06-01-measurement-of-the-electric-fluctuation-spect
 date: 2005-06-01
 venue: 'Physical Review Letters'
 link: 'https://doi.org/10.1103/PhysRevLett.94.215002'
-excerpt: 'Bale et al., Physical Review Letters 94, 215002 (2005)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Physical Review Letters 94, 215002 (2005)

@@ -5,7 +5,7 @@ permalink: /publication/1998-01-01-transverse-z-mode-waves-in-the-terrestrial-el
 date: 1998-01-01
 venue: 'Geophysical Research Letters'
 link: 'https://doi.org/10.1029/97GL03493'
-excerpt: 'Bale et al., Geophysical Research Letters 25, 9 (1998)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Geophysical Research Letters 25, 9 (1998)

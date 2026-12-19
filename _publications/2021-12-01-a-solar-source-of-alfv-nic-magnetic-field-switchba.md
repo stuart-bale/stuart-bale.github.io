@@ -5,7 +5,7 @@ permalink: /publication/2021-12-01-a-solar-source-of-alfv-nic-magnetic-field-swi
 date: 2021-12-01
 venue: 'ApJ'
 link: 'https://doi.org/10.3847/1538-4357/ac2d8c'
-excerpt: 'Bale et al., ApJ 923, 174 (2021)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., ApJ 923, 174 (2021)

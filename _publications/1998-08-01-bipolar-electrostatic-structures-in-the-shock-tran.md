@@ -5,7 +5,7 @@ permalink: /publication/1998-08-01-bipolar-electrostatic-structures-in-the-shock
 date: 1998-08-01
 venue: 'Geophysical Research Letters'
 link: 'https://doi.org/10.1029/98GL02111'
-excerpt: 'Bale et al., Geophysical Research Letters 25, 2929 (1998)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Geophysical Research Letters 25, 2929 (1998)

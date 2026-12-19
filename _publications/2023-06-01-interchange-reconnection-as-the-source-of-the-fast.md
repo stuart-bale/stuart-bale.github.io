@@ -5,7 +5,7 @@ permalink: /publication/2023-06-01-interchange-reconnection-as-the-source-of-the
 date: 2023-06-01
 venue: 'Nature'
 link: 'https://doi.org/10.1038/s41586-023-05955-3'
-excerpt: 'Bale et al., Nature 618, 252 (2023)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Nature 618, 252 (2023)

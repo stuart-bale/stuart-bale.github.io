@@ -5,7 +5,7 @@ permalink: /publication/2009-11-01-magnetic-fluctuation-power-near-proton-temper
 date: 2009-11-01
 venue: 'Physical Review Letters'
 link: 'https://doi.org/10.1103/PhysRevLett.103.211101'
-excerpt: 'Bale et al., Physical Review Letters 103, 211101 (2009)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Physical Review Letters 103, 211101 (2009)

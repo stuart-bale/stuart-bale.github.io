@@ -5,7 +5,7 @@ permalink: /publication/1996-01-01-phase-coupling-in-langmuir-wave-packets-possi
 date: 1996-01-01
 venue: 'Geophysical Research Letters'
 link: 'https://doi.org/10.1029/95GL03595'
-excerpt: 'Bale et al., Geophysical Research Letters 23, 109 (1996)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Geophysical Research Letters 23, 109 (1996)

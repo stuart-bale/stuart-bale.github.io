@@ -5,7 +5,7 @@ permalink: /publication/1997-06-01-evidence-of-currents-and-unstable-particle-di
 date: 1997-06-01
 venue: 'Geophysical Research Letters'
 link: 'https://doi.org/10.1029/97GL01193'
-excerpt: 'Bale et al., Geophysical Research Letters 24, 1427 (1997)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Geophysical Research Letters 24, 1427 (1997)

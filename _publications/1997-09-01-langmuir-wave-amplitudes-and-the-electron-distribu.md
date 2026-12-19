@@ -5,7 +5,7 @@ permalink: /publication/1997-09-01-langmuir-wave-amplitudes-and-the-electron-dis
 date: 1997-09-01
 venue: 'Advances in Space Research'
 link: 'https://doi.org/10.1016/S0273-1177(97)00457-2'
-excerpt: 'Bale et al., Advances in Space Research 20, 695 (1997)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Advances in Space Research 20, 695 (1997)

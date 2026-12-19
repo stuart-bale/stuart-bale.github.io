@@ -5,7 +5,7 @@ permalink: /publication/2016-12-01-the-fields-instrument-suite-for-solar-probe-p
 date: 2016-12-01
 venue: 'Space Science Reviews'
 link: 'https://doi.org/10.1007/s11214-016-0244-5'
-excerpt: 'Bale et al., Space Science Reviews 204, 49 (2016)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Space Science Reviews 204, 49 (2016)

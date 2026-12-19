@@ -5,7 +5,7 @@ permalink: /publication/2000-12-01-on-the-beam-speed-and-wavenumber-of-intense-e
 date: 2000-12-01
 venue: 'Journal of Geophysical Research'
 link: 'https://doi.org/10.1029/2000JA900042'
-excerpt: 'Bale et al., Journal of Geophysical Research 105, 27353 (2000)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Journal of Geophysical Research 105, 27353 (2000)

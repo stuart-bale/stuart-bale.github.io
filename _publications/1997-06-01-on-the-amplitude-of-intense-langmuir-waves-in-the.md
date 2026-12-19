@@ -5,7 +5,7 @@ permalink: /publication/1997-06-01-on-the-amplitude-of-intense-langmuir-waves-in
 date: 1997-06-01
 venue: 'Journal of Geophysical Research'
 link: 'https://doi.org/10.1029/97JA00938'
-excerpt: 'Bale et al., Journal of Geophysical Research 102, 11281 (1997)'
+excerpt: 'Bale et al.'
 ---
 
 Bale et al., Journal of Geophysical Research 102, 11281 (1997)
