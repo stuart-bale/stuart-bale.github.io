@@ -11,6 +11,9 @@ Principal Investigator. Electric and magnetic fields, plasma waves and radio emi
 **LuSEE-Night**  
 Principal Investigator. A low frequency radio telescope on the lunar far side.
 
+**LuSEE-Lite**  
+Principal Investigator. Electromagnetic and radio measurements from the lunar surface.
+
 **[STEREO/WAVES](https://swaves.gsfc.nasa.gov/)**  
 Principal Investigator. Radio and plasma wave instrument on the twin STEREO spacecraft.
 
