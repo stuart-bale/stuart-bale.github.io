@@ -12,4 +12,4 @@ I am a Professor of Physics at the [University of California, Berkeley](https://
 
 My research is experimental plasma astrophysics: in situ measurements of collisionless shocks, magnetic reconnection, plasma turbulence and radio emission, the origin of the solar wind, and low frequency radio astronomy.
 
-I am the NASA Principal Investigator for the FIELDS experiment on Parker Solar Probe, for experiments on the Wind and STEREO missions, and for the Lunar Surface Electromagnetics Experiment (LuSEE-Night and LuSEE-Lite).
+I am the NASA PI for the FIELDS experiment on Parker Solar Probe, for experiments on the Wind and STEREO missions, and for the Lunar Surface Electromagnetics Experiment (LuSEE-Night and LuSEE-Lite).
