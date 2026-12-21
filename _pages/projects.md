@@ -5,7 +5,7 @@ permalink: /projects/
 author_profile: true
 ---
 
-**[Parker Solar Probe FIELDS](https://fields.ssl.berkeley.edu/)**  
+**[Parker Solar Probe FIELDS](https://parkersolarprobe.jhuapl.edu/)**  
 NASA PI. Electric and magnetic fields, plasma waves and radio emission in the solar corona.
 
 **LuSEE-Night**  
